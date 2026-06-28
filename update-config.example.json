@@ -1,0 +1,4 @@
+﻿{
+  "_说明": "将 url 改为你存放更新文件（.exe + latest.yml）的服务器地址",
+  "url": "https://your-server.com/updates/"
+}

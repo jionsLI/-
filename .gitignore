@@ -1,0 +1,15 @@
+﻿node_modules/
+dist/
+chrome-profile/
+outputs/
+.采集状态.json
+*.log
+.DS_Store
+Thumbs.db
+aliyun-oss-config.json
+update-config.json
+personal-config.json
+# Large binaries
+electron-*.zip
+*.zip
+dist-obfuscated/

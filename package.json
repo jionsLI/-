@@ -1,0 +1,68 @@
+﻿{
+  "name": "pdd-client",
+  "version": "1.0.1",
+  "description": "拼多多商家数据管家 - 桌面客户端",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder build --win",
+    "build:publish": "electron-builder build --win --publish always",
+    "build-dir": "electron-builder build --win --dir"
+  },
+  "keywords": [
+    "pdd",
+    "拼多多",
+    "数据采集"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "electron-store": "^8.2.0",
+    "electron-updater": "^6.8.9",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.61.1",
+    "sharp": "^0.35.2"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "javascript-obfuscator": "^5.4.3"
+  },
+  "build": {
+    "appId": "com.pdd.datamanager",
+    "productName": "拼多多商家数据管家",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "node_modules/**/*"
+    ],
+    "publish": {
+    "provider": "github",
+    "owner": "jionsLI",
+    "repo": "-",
+    "releaseType": "release"
+  },
+  "win": {
+      "target": "nsis",
+      "icon": "app-icon.ico",
+      "requestedExecutionLevel": "asInvoker",
+      "certificateSubjectName": null
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "拼多多商家数据管家",
+      "createStartMenuShortcut": true,
+      "installerIcon": "app-icon.ico",
+      "uninstallerIcon": "app-icon.ico",
+      "license": null
+    },
+    "icon": "app-icon.ico"
+  }
+}

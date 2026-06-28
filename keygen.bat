@@ -1,0 +1,12 @@
+@echo off
+chcp 65001 >nul
+title ?????? - ?????????
+echo ========================================
+echo   ??????
+echo   ???...
+echo ========================================
+echo.
+cd /d "%~dp0"
+node keygen.js
+echo.
+pause

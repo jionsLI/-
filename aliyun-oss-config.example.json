@@ -1,0 +1,6 @@
+﻿{
+  "_说明": "把 bucket 和 endpoint 改成你的阿里云 OSS 信息",
+  "bucket": "你的Bucket名",
+  "endpoint": "oss-cn-区域.aliyuncs.com",
+  "remotePath": "数据管家/更新/"
+}
